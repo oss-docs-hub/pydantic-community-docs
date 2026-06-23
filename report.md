@@ -16,9 +16,9 @@ Generated community documentation for **Pydantic v2.13.4** using Sourcey 3.6.3. 
 
 ## Deployment
 
-- **URL:** https://umbtest03.github.io/pydantic-community-docs/
+- **URL:** https://oss-docs-hub.github.io/pydantic-community-docs/
 - **Platform:** GitHub Pages (gh-pages branch)
-- **Domain:** umbtest03.github.io (durable organization home)
+- **Domain:** oss-docs-hub.github.io (durable organization home)
 - **Source:** https://github.com/umbtest03/pydantic-community-docs
 
 ## Ecosystem Differentiation
